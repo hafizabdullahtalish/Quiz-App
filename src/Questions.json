@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What does HTML stand for?",
+    "options": [
+      "Hyper Text Markup Language",
+      "Home Tool Markup Language",
+      "Hyperlinks and Text Mark Language",
+      "High Text Machine Language"
+    ],
+   "answer": "Hyper Text Markup Language"
+  },
+  {
+    "question": "Which language is used for styling web pages?",
+    "options": [
+      "HTML",
+      "JQuery",
+      "CSS",
+      "XML"
+    ],
+    "answer": "CSS"
+  },
+  {
+    "question": "Which JavaScript method converts object into JSON string?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "toString()",
+      "convertJSON()"
+    ],
+    "answer": "JSON.stringify()"
+  }
+]
